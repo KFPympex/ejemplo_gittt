@@ -1,2 +1,3 @@
 # ejemplo_gittt
-Esta es una cueva de impementacion 
+
+Repositorio de prueba para practicar con Git. No tiene código.
